@@ -10,7 +10,7 @@ export default function AppEntry() {
     const checkLogin = async () => {
       const user = await AsyncStorage.getItem('user');
       if (user) {
-        router.replace('/home');
+        router.replace('../../welcome');
       } else {
         router.replace('/login');
       }
